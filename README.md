@@ -6,7 +6,7 @@ I'm learning about GitHub and markdown.
 
 Resources
 
-. INE Bootcamp: CitHub for Everyone
+. INE Bootcamp: GitHub for Everyone
 
 . HackMD collaborative markdown editor
 
